@@ -16,10 +16,10 @@ New accounts start a 30-day Pro trial with no credit card required. All tools ar
 
 ### Claude Code
 
-Once the repository is published on GitHub, install the plugin, which adds both the connector and the skill (replace `<github-owner>` with the repository owner):
+Once the repository is published on GitHub, install the plugin, which adds both the connector and the skill (replace `jonbma` with the repository owner):
 
 ```text
-/plugin marketplace add <github-owner>/publiccomps-claude-plugin
+/plugin marketplace add jonbma/publiccomps-claude-plugin
 /plugin install public-comps@public-comps
 ```
 
