@@ -1,0 +1,33 @@
+{
+  "name": "public-comps",
+  "displayName": "Public Comps",
+  "version": "1.0.0",
+  "description": "Comps tables, valuation multiples, consensus estimates and KPIs for public tech, AI, software and fintech companies, with sources.",
+  "author": {
+    "name": "Public Comps",
+    "email": "team@publiccomps.com",
+    "url": "https://publiccomps.com"
+  },
+  "homepage": "https://publiccomps.com",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "comps",
+    "comparable-companies",
+    "valuation",
+    "valuation-multiples",
+    "consensus-estimates",
+    "saas",
+    "fintech",
+    "stock-screener",
+    "earnings",
+    "private-company-valuation",
+    "financial-data"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://docs.publiccomps.com/integrations/mcp-and-api",
+  "supportUrl": "https://docs.publiccomps.com/mcp/troubleshooting",
+  "privacyPolicyUrl": "https://publiccomps.com/privacy",
+  "termsOfServiceUrl": "https://publiccomps.com/terms"
+}

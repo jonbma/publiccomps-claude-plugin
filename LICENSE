@@ -1,0 +1,20 @@
+Public Comps plugin license
+
+Copyright (c) 2026 SaaSy Metrics, LLC. All rights reserved.
+
+This license applies only to the Public Comps plugin files in this repository
+(the skill, reference workflows, evals, manifest, and documentation). It does
+not grant any right to Public Comps data, which is governed by the Public Comps
+terms of service at https://publiccomps.com/terms.
+
+Permission is granted to download and use these plugin files with Claude to
+access the Public Comps MCP server at https://mcp.publiccomps.com/mcp, and to
+copy them for that purpose.
+
+You may not sell, sublicense, or redistribute these files, or publish modified
+versions, without prior written permission from Public Comps.
+
+THE FILES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. Nothing produced
+with this plugin is investment advice.
+
+Questions: team@publiccomps.com

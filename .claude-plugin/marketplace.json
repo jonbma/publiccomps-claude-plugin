@@ -1,0 +1,25 @@
+{
+  "name": "public-comps",
+  "owner": {
+    "name": "Public Comps",
+    "email": "team@publiccomps.com"
+  },
+  "description": "Comps tables, valuation multiples, consensus estimates and KPIs for public tech, AI, software and fintech companies, with sources.",
+  "plugins": [
+    {
+      "name": "public-comps",
+      "displayName": "Public Comps",
+      "source": "./",
+      "description": "Comps tables, valuation multiples, consensus estimates and KPIs for public tech, AI, software and fintech companies, with sources.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Public Comps",
+        "email": "team@publiccomps.com",
+        "url": "https://publiccomps.com"
+      },
+      "homepage": "https://publiccomps.com",
+      "keywords": ["comps", "valuation", "consensus-estimates", "saas", "fintech", "stock-screener"],
+      "category": "financial-services"
+    }
+  ]
+}

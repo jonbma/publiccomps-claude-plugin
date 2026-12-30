@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "public-comps": {
+      "type": "http",
+      "url": "https://mcp.publiccomps.com/mcp"
+    }
+  }
+}
